@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | VoxCivic</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🗣️ VoxCivic</div>
+
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/submit">Submit Complaint</a></li>
+        <li><a href="/complaints">My Complaints</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+
+    <h1>Welcome, {{ username }} 👋</h1>
+
+    <p>
+        Welcome to <strong>VoxCivic</strong>.
+    </p>
+
+    <p style="margin-bottom:30px;">
+        <strong>Your Voice. Better Governance.</strong>
+    </p>
+
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <h2>📝</h2>
+            <h3>Submit Complaint</h3>
+            <p>Report a new civic issue quickly.</p>
+            <br>
+            <a href="/submit">
+                <button>Submit Complaint</button>
+            </a>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>📋</h2>
+            <h3>My Complaints</h3>
+            <p>Track all complaints you have submitted.</p>
+            <br>
+            <a href="/complaints">
+                <button>View Complaints</button>
+            </a>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>📊</h2>
+            <h3>Transparency</h3>
+            <p>Future updates will display public complaint statistics.</p>
+            <br>
+            <button disabled>Coming Soon</button>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <h2>Why VoxCivic?</h2>
+
+    <table>
+
+        <tr>
+            <th>Feature</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>User Registration</td>
+            <td>✅ Active</td>
+        </tr>
+
+        <tr>
+            <td>Complaint Submission</td>
+            <td>✅ Active</td>
+        </tr>
+
+        <tr>
+            <td>Complaint Tracking</td>
+            <td>✅ Active</td>
+        </tr>
+
+        <tr>
+            <td>Transparency Dashboard</td>
+            <td>🚧 Coming Soon</td>
+        </tr>
+
+    </table>
+
+</div>
+
+</body>
+</html>

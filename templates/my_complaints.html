@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Complaints | VoxCivic</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🗣️ VoxCivic</div>
+
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/submit">Submit Complaint</a></li>
+        <li><a href="/complaints">My Complaints</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="my-complaints">
+
+    <h1>📋 My Complaints</h1>
+
+    <p><strong>VoxCivic</strong></p>
+
+    <p>Your Voice. Better Governance.</p>
+
+    <br>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Category</th>
+            <th>Location</th>
+            <th>Title</th>
+            <th>Status</th>
+        </tr>
+
+        {% for complaint in complaints %}
+
+        <tr>
+
+            <td>{{ complaint[0] }}</td>
+
+            <td>{{ complaint[1] }}</td>
+
+            <td>{{ complaint[2] }}</td>
+
+            <td>{{ complaint[3] }}</td>
+
+            <td>
+                {% if complaint[4] == "Pending" %}
+                    🟡 Pending
+                {% elif complaint[4] == "Resolved" %}
+                    🟢 Resolved
+                {% else %}
+                    {{ complaint[4] }}
+                {% endif %}
+            </td>
+
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="/submit">
+        <button>➕ Submit Another Complaint</button>
+    </a>
+
+</div>
+
+</body>
+</html>

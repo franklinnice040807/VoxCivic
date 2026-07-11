@@ -1,0 +1,608 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8fafc;
+}
+
+/* Navigation */
+
+nav{
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#ffd54f;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:90px 20px;
+    background:white;
+}
+
+.hero h1{
+    font-size:50px;
+    color:#1f2937;
+}
+
+.hero p{
+    margin:25px auto;
+    width:60%;
+    color:#555;
+    font-size:20px;
+}
+
+.buttons button{
+    padding:15px 30px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+}
+
+.secondary{
+    background:#10b981;
+}
+
+/* How It Works */
+
+.how-it-works{
+    padding:70px;
+    text-align:center;
+}
+
+.steps{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.step{
+    background:white;
+    width:300px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+/* Features */
+
+.features{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:50px;
+}
+
+.card{
+    width:250px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+/* Statistics */
+
+.stats{
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    padding:60px;
+}
+
+.stat-box{
+    text-align:center;
+}
+
+.stat-box h2{
+    font-size:40px;
+}
+
+/* Footer */
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+footer p{
+    margin-top:10px;
+}
+/* Register Page */
+
+.register-container{
+
+    width:400px;
+
+    margin:60px auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.register-container h1{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.register-container p{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.register-container form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.register-container input{
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+}
+
+.register-container button{
+
+    padding:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.register-container button:hover{
+
+    background:#1d4ed8;
+
+}
+/* Login Page */
+
+.login-container{
+
+    width:400px;
+
+    margin:80px auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.login-container h1{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.login-container p{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.login-container form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.login-container input{
+
+    padding:12px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+}
+
+.login-container button{
+
+    padding:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.login-container button:hover{
+
+    background:#1d4ed8;
+
+}
+/* Dashboard */
+
+.dashboard{
+
+    padding:50px;
+
+}
+
+.dashboard h1{
+
+    margin-bottom:10px;
+
+}
+
+.dashboard p{
+
+    color:#555;
+
+}
+
+.dashboard-cards{
+
+    display:flex;
+
+    gap:20px;
+
+    margin:40px 0;
+
+    flex-wrap:wrap;
+
+}
+
+.dashboard-card{
+
+    flex:1;
+
+    min-width:200px;
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.dashboard-card h2{
+
+    color:#2563eb;
+
+    font-size:36px;
+
+}
+
+.action-buttons{
+
+    margin-bottom:40px;
+
+}
+
+.action-buttons button{
+
+    padding:12px 25px;
+
+    margin-right:15px;
+
+    border:none;
+
+    border-radius:6px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+table th,
+table td{
+
+    border:1px solid #ddd;
+
+    padding:15px;
+
+    text-align:center;
+
+}
+
+table th{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+/* Submit Complaint */
+
+.complaint-container{
+
+    width:700px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.complaint-container h1{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.complaint-container p{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.complaint-container form{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.complaint-container label{
+
+    margin-top:15px;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.complaint-container input,
+.complaint-container select,
+.complaint-container textarea{
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:6px;
+
+    font-size:16px;
+
+}
+
+.complaint-container textarea{
+
+    resize:vertical;
+
+}
+
+.complaint-container button{
+
+    margin-top:25px;
+
+    padding:14px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+}
+
+.complaint-container button:hover{
+
+    background:#1d4ed8;
+
+}
+/* My Complaints */
+
+.my-complaints{
+
+    width:90%;
+
+    margin:50px auto;
+
+}
+
+.my-complaints h1{
+
+    margin-bottom:10px;
+
+}
+
+.my-complaints p{
+
+    margin-bottom:30px;
+
+}
+
+.my-complaints table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.my-complaints th{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.my-complaints th,
+.my-complaints td{
+
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    text-align:center;
+
+}
+
+.my-complaints button{
+
+    padding:8px 16px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+.pending{
+
+    color:#d97706;
+
+    font-weight:bold;
+
+}
+
+.progress{
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+}
+
+.resolved{
+
+    color:#16a34a;
+
+    font-weight:bold;
+
+}

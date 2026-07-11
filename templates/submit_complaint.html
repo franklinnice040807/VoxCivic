@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Complaint | VoxCivic</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<nav>
+    <div class="logo">🗣️ VoxCivic</div>
+
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/complaints">My Complaints</a></li>
+        <li><a href="/logout">Logout</a></li>
+    </ul>
+</nav>
+
+<div class="complaint-container">
+
+    <h1>📝 Submit a Complaint</h1>
+
+    <p><strong>VoxCivic</strong></p>
+
+    <p>Your Voice. Better Governance.</p>
+
+    <form action="/submit" method="POST">
+
+        <label>Complaint Category</label>
+
+        <select name="category" required>
+            <option value="">Choose a Category</option>
+            <option>Road Damage</option>
+            <option>Garbage Collection</option>
+            <option>Water Supply</option>
+            <option>Street Light</option>
+            <option>Drainage</option>
+            <option>Public Transport</option>
+            <option>Noise Pollution</option>
+            <option>Illegal Construction</option>
+            <option>Other</option>
+        </select>
+
+        <label>Location</label>
+
+        <input
+            type="text"
+            name="location"
+            placeholder="Enter the Location"
+            required
+        >
+
+        <label>Complaint Title</label>
+
+        <input
+            type="text"
+            name="title"
+            placeholder="Enter Complaint Title"
+            required
+        >
+
+        <label>Description</label>
+
+        <textarea
+            name="description"
+            rows="6"
+            placeholder="Describe the issue in detail..."
+            required
+        ></textarea>
+
+        <label>Evidence (Coming Soon)</label>
+
+        <input type="file" disabled>
+
+        <small>📷 Image upload will be available in a future version.</small>
+
+        <br><br>
+
+        <button type="submit">
+            🚀 Submit Complaint
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

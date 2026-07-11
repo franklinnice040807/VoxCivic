@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | VoxCivic</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🗣️ VoxCivic</div>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/login">Login</a></li>
+    </ul>
+</nav>
+
+<div class="register-container">
+
+    <h1>Create Your Account 🚀</h1>
+
+    <p><strong>VoxCivic</strong></p>
+
+    <p>Your Voice. Better Governance.</p>
+
+    <form action="/register" method="POST">
+
+        <input
+            type="text"
+            name="fullname"
+            placeholder="Full Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+        >
+
+        <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number"
+            required
+        >
+
+        <input
+            type="text"
+            name="district"
+            placeholder="District / City"
+            required
+        >
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Create Password"
+            required
+        >
+
+        <input
+            type="password"
+            name="confirm_password"
+            placeholder="Confirm Password"
+            required
+        >
+
+        <button type="submit">
+            🚀 Create Account
+        </button>
+
+    </form>
+
+    <p style="margin-top:20px;">
+        Already have an account?
+        <a href="/login"><strong>Login Here</strong></a>
+    </p>
+
+</div>
+
+</body>
+</html>
